@@ -82,3 +82,27 @@ print(nested_list[1][0])
 # num = [2,3,7,8,3]
 # new_list = num.copy()
 # print(new_list)
+
+# List slicing 
+# ------------
+# syntax
+# list_name[start : end : step]
+
+numbers = [10, 20, 30, 40, 50, 60 , 70, 80, 90, 100]
+print(numbers[0:3])
+print(numbers[2:])
+print(numbers[:3])
+print(numbers[:])
+print(numbers[0:8:2])
+print(numbers[0:8:3])
+print(numbers[::-1]) # reverse
+print(numbers[::-2]) # reverse and skip
+print(numbers[-2:])
+print(numbers[:-4])
+
+# palindrome 
+text = 'mom'
+new_list = text.split(" ")
+print(new_list)
+print(new_list[0][::-1] == text)
+
